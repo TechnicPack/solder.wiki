@@ -27,5 +27,7 @@ The easiest way to deploy and manage a public install is through [Laravel Forge]
    - repository: indemnity83/solder
    - branch: master
    - **Uncheck install composer dependencies** (this is important, it will fail if you forget to uncheck this)
- - Once the repository is installed, change the deploy script by adding `--no-dev` to the composer options (the line should look like `composer install --no-interaction --prefer-dist --optimize-autoloader --no-dev`)
- - Finally, hit the `Deploy Now` button (**Note that this script is set to wipe out the database each time it deploys!**)
+ - Once the repository is installed, change the deploy script in two places:
+   - First by adding `--no-dev` to the composer options (the line should look like `composer install --no-interaction --prefer-dist --optimize-autoloader --no-dev`)
+   - Second, set the database migration to include a seeder by adding `--seed` to the migrate line (the line should look like `php artisan migrate --seed`)
+ - Finally, hit the `Deploy Now` button 
