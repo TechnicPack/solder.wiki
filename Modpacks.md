@@ -23,3 +23,27 @@ HTTP/1.1 200 OK
         "status": "public",
     }
 ``` 
+
+### Upload a modpack icon
+
+```http
+PUT /api/modpacks/{modpack_id}/icon HTTP/1.1
+Authorization: Bearer AUTH_TOKEN
+Content-Length: CONTENT_LENGTH
+Content-Type: image/png
+
+BINARY_FILE_DATA
+```
+
+
+Response
+```http
+HTTP/1.1 200 OK
+
+    {
+        "id": 1,
+        "name": "Attack of the B-Team",
+        "slug": "attack-of-the-bteam",
+        "status": "public",
+    }
+``` 
