@@ -1,0 +1,39 @@
+### Create a package release
+
+Creating a package release is a two step process. First, `POST` all of the meta data for the release before sending it. This is a huge benefit over multipart, as this small and simple HTTP request has a much better chance of being successful first time than a request with a 20mb zip file in it. This small web request is likely to sneak through, and reduce the chance of that version being lost, which is so so so annoying.
+
+Then, the HTTP response of the video contains a Location header with a URL to the archive upload endpoint:
+
+Request
+```http
+POST /api/packages/1/resources HTTP/1.1
+Authentication: Bearer some-token
+
+    {
+        "version": "7.1.22"
+    }
+```
+
+Response
+```http
+HTTP/1.1 200 OK
+Location: UPLOAD_URL
+
+    {
+        "id": 1,
+        "version": "7.1.22",
+        "md5": "",
+        "url": ""
+    }
+``` 
+
+Using the Location provided, `PUT` the binary data as required. Whatever is successfully received by the server will overwrite any existing file. So you can use this endpoint to re-upload file too.
+
+```http
+PUT UPLOAD_URL HTTP/1.1
+Authorization: Bearer AUTH_TOKEN
+Content-Length: CONTENT_LENGTH
+Content-Type: CONTENT_TYPE
+
+BINARY_FILE_DATA
+```
