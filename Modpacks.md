@@ -1,3 +1,32 @@
+### Browse all modpacks
+
+Request
+```http
+GET /api/modpacks HTTP/1.1
+Authentication: Bearer some-token
+```
+
+Response
+```http
+HTTP/1.1 200 OK
+
+    [
+    {
+        "id": 1,
+        "name": "Attack of the B-Team",
+        "slug": "attack-of-the-bteam",
+        "status": "public",
+    },
+    {
+        "id": 2,
+        "name": "Hexxit",
+        "slug": "hexxit",
+        "status": "public",
+    },
+    ]
+``` 
+
+
 ### Add a modpack
 
 Request
