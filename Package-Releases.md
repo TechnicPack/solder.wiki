@@ -60,7 +60,7 @@ Location: UPLOAD_URL
     }
 ``` 
 
-### Upload an archive file
+### Upload a file archive
 Using the Location provided, `PUT` the binary data as required. Whatever is successfully received by the server will overwrite any existing file. So you can use this endpoint to re-upload file too.
 
 ```http
