@@ -1,4 +1,4 @@
-### Read all package releases that belong to a build
+### Browse all package releases that belong to a build
 
 Request
 ```http
