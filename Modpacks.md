@@ -11,18 +11,18 @@ Response
 HTTP/1.1 200 OK
 
     [
-    {
-        "id": 1,
-        "name": "Attack of the B-Team",
-        "slug": "attack-of-the-bteam",
-        "status": "public",
-    },
-    {
-        "id": 2,
-        "name": "Hexxit",
-        "slug": "hexxit",
-        "status": "public",
-    },
+        {
+            "id": 1,
+            "name": "Attack of the B-Team",
+            "slug": "attack-of-the-bteam",
+            "status": "public",
+        },
+        {
+            "id": 2,
+            "name": "Hexxit",
+            "slug": "hexxit",
+            "status": "public",
+        }
     ]
 ``` 
 
