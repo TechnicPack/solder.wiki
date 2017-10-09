@@ -19,7 +19,7 @@ HTTP/1.1 200 OK
     }
 ``` 
 
-### Create a modpack build
+### Add a modpack build
 
 Request
 ```http
