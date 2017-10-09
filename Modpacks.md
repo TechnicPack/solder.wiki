@@ -1,4 +1,4 @@
-### Create a modpack
+### Add a modpack
 
 Request
 ```http
