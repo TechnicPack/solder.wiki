@@ -6,10 +6,11 @@ Then, the HTTP response of the video contains a Location header with a URL to th
 
 Request
 ```http
-POST /api/packages/1/resources HTTP/1.1
+POST /api/releases HTTP/1.1
 Authentication: Bearer some-token
 
     {
+        "package_id": 1,
         "version": "7.1.22"
     }
 ```
@@ -21,6 +22,7 @@ Location: UPLOAD_URL
 
     {
         "id": 1,
+        "package_id": 1,
         "version": "7.1.22",
         "md5": "",
         "url": ""
