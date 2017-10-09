@@ -38,3 +38,17 @@ Content-Type: CONTENT_TYPE
 
 BINARY_FILE_DATA
 ```
+
+
+Response
+```http
+HTTP/1.1 200 OK
+Location: UPLOAD_URL
+
+    {
+        "id": 1,
+        "version": "7.1.22",
+        "md5": "c18d9c4e25f2d3faef3f2bc998068861",
+        "url": "https://s3-us-west-1.amazonaws.com/solder/mods/buildcraft/buildcraft-7.1.22.zip"
+    }
+``` 
