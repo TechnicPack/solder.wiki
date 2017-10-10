@@ -26,6 +26,31 @@ HTTP/1.1 200 OK
     ]
 ``` 
 
+### Browse all builds that belong to a modpack
+
+Request
+```http
+GET /api/modpacks/{modpack_id}/builds HTTP/1.1
+Authentication: Bearer some-token
+```
+
+Response
+```http
+HTTP/1.1 200 OK
+Location: UPLOAD_URL
+
+    [
+        {
+            "id": 1,
+            "version": "1.0.0",
+        },
+        {
+            "id": 1,
+            "version": "1.2.0",
+        }
+    ]
+``` 
+
 
 ### Add a modpack
 
