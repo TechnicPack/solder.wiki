@@ -1,4 +1,4 @@
-### Create a package
+### Add a package
 
 Request
 ```http
