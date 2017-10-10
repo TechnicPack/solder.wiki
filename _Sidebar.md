@@ -5,4 +5,3 @@ API Documentation
 * [[Modpack Builds]]
 * [[Packages]]
 * [[Package Releases]]
-* [[Bundles]]
