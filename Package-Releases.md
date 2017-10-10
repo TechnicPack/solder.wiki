@@ -29,7 +29,7 @@ Location: UPLOAD_URL
     ]
 ``` 
 
-### Create a package release
+### Add a package release
 
 Creating a package release is a two step process. First, `POST` all of the meta data for the release before sending it. This is a huge benefit over multipart, as this small and simple HTTP request has a much better chance of being successful first time than a request with a 20mb zip file in it. This small web request is likely to sneak through, and reduce the chance of that version being lost, which is so so so annoying.
 
