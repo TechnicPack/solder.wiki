@@ -49,7 +49,7 @@ HTTP/1.1 200 OK
 
 Request
 ```http
-POST /api/builds/{build_id}/releases HTTP/1.1
+POST /api/builds/{build_id}/bundles HTTP/1.1
 Authentication: Bearer {access-token}
 
     {
@@ -62,6 +62,7 @@ Response
 HTTP/1.1 200 OK
 
     {
+        "id": 1,
         "release_id": 1,
     }
 ``` 
@@ -70,7 +71,7 @@ HTTP/1.1 200 OK
 
 Request
 ```http
-POST /api/builds/{build_id}/releases/{release_id} HTTP/1.1
+POST /api/builds/{build_id}/bundles/{bundle_id} HTTP/1.1
 Authentication: Bearer {access-token}
 
     {
@@ -83,6 +84,7 @@ Response
 HTTP/1.1 200 OK
 
     {
+        "id": 1,
         "release_id": 2,
     }
 ``` 
