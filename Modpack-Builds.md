@@ -44,3 +44,46 @@ HTTP/1.1 200 OK
         "status": "public"
     }
 ``` 
+
+### Bundle a release
+
+Request
+```http
+POST /api/builds/{build_id}/releases HTTP/1.1
+Authentication: Bearer {access-token}
+
+    {
+        "release_id": 1,
+    }
+```
+
+Response
+```http
+HTTP/1.1 200 OK
+
+    {
+        "release_id": 1,
+    }
+``` 
+
+### Edit a bundle
+
+Request
+```http
+POST /api/builds/{build_id}/releases/{release_id} HTTP/1.1
+Authentication: Bearer {access-token}
+
+    {
+        "release_id": 2,
+    }
+```
+
+Response
+```http
+HTTP/1.1 200 OK
+
+    {
+        "release_id": 2,
+    }
+``` 
+
